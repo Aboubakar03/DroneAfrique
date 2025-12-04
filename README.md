@@ -141,12 +141,12 @@ Nous recherchons activement des contributeurs dans tous les domaines :
 **Cherchons 20-25 personnes passionnées pour équipe core !**
 
 ### Fondateur
-- **[Ton Nom]** - Vision & Coordination (Bobo-Dioulasso, Burkina Faso)
+- **DAS** - Vision & Coordination (Bobo-Dioulasso, Burkina Faso)
 
 ### Nous Rejoindre
-- 📧 Email : contact@droneafrique.org
+- 📧 Email : drameaboubacar03s@gmail.com
 - 💬 Discord : [Lien à venir]
-- 📱 WhatsApp : [Numéro]
+- 📱 WhatsApp : 226 66 14 49 12
 
 [👥 Voir opportunités](docs/05-recrutement-equipe.md)
 
@@ -194,17 +194,16 @@ Sous condition de :
 
 Nous remercions nos supporters (liste à venir).
 
-**Devenir sponsor** : contact@droneafrique.org
+**Devenir sponsor** : drameaboubacar03s@gmail.com
 
 ---
 
 ## 📞 Contact
 
-- 🌐 Site web : [www.droneafrique.org](http://droneafrique.org) (à venir)
-- 📧 Email : contact@droneafrique.org
-- 🐦 Twitter : [@DroneAfrique](https://twitter.com/DroneAfrique)
-- 💼 LinkedIn : [DroneAfrique](https://linkedin.com/company/droneafrique)
-- 📘 Facebook : [DroneAfrique](https://facebook.com/droneafrique)
+- 🌐 Site web : [www.droneafrique.org] (à venir)
+- 📧 Email : drameaboubacar03s@gmail.com
+- 💼 LinkedIn : https://www.linkedin.com/feed/
+- 📘 Facebook : https://web.facebook.com/profile.php?id=61582917114469
 
 ---
 
